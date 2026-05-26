@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Site Connectivity Tracker</title>
+</head>
+<body>
+    <h2>Site Connectivity Tracker</h2>
+    {% if status == 'Online' %}
+        <p style="color: green;">{{ url }} is online.</p>
+    {% else %}
+        <p style="color: red;">{{ url }} is offline.</p>
+    {% endif %}
+</body>
+</html>
